@@ -222,18 +222,18 @@ a:focus-visible,button:focus-visible { outline: 2px solid #8bd3e2; outline-offse
 .visual-nav { background: #080e16ed; border-bottom-color: #acc6d91c; box-shadow: 0 8px 30px #00000012; }
 .visual-nav > div { height: 88px; gap: 35px; }
 .visual-nav > div > nav { gap: 5px; letter-spacing: 0; text-transform: none; font-size: 13px; font-weight: 500; }
-.visual-nav > div > nav > .nav-link { position: relative; display: inline-flex; align-items: center; gap: 18px; padding: 13px 14px; border-radius: 6px; color: #b9c9d6; transition: color .2s, background .2s; }
-.visual-nav > div > nav > .nav-link:not(.nav-contact)::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 5px; height: 2px; background: #8bd3e2; transform: scaleX(0); transform-origin: center; transition: transform .2s; }
-.visual-nav > div > nav > .nav-link:not(.nav-contact):hover { background: #b6d9ed09; color: #fff; }
-.visual-nav > div > nav > .nav-link:not(.nav-contact):hover::after,
+.visual-nav > div > nav > .nav-link { position: relative; display: inline-flex; align-items: center; gap: 18px; min-height: 44px; padding: 13px 14px; border-radius: 0; color: #b9c9d6; transition: color .2s, border-color .2s, background .2s; }
+.visual-nav > div > nav > .nav-link:not(.nav-login)::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 5px; height: 2px; background: #8bd3e2; transform: scaleX(0); transform-origin: center; transition: transform .2s; }
+.visual-nav > div > nav > .nav-link:not(.nav-login):hover { background: transparent; color: #fff; }
+.visual-nav > div > nav > .nav-link:not(.nav-login):hover::after,
 .visual-nav > div > nav > .nav-link.is-current::after { transform: scaleX(1); }
 .visual-nav > div > nav > .nav-link.is-current { color: #e4f7fc; }
 .visual-nav > div > nav > span { display: none; }
-.visual-nav > div > nav > .nav-contact { margin-left: 19px; padding: 12px 19px; border: 1px solid #63899e80; border-radius: 6px; color: #deeff7; background: #21415555; }
-.visual-nav > div > nav > .nav-contact:hover,
-.visual-nav > div > nav > .nav-contact.is-current { color: #0b1721; border-color: #91cede; background: #a0d8e6; }
-.visual-nav > div > button { width: 44px; height: 44px; padding: 0; margin-right: 0; border: 1px solid #3d566b80; border-radius: 9px; background: #1727387a; color: #e4f1f8; }
-.visual-nav > nav { position: absolute; top: calc(100% + 10px); left: max(22px,calc((100% - 1240px)/2)); right: max(22px,calc((100% - 1240px)/2)); border: 1px solid #344e63; border-radius: 13px; background: #101d2bf5; box-shadow: 0 22px 60px #0007; overflow-y: auto; max-height: calc(100dvh - 114px); backdrop-filter: blur(20px); }
+.visual-nav > div > nav > .nav-contact { margin-left: 0; }
+.visual-nav > div > nav > .nav-contact > svg { display: none; }
+.visual-nav > div > button { width: 44px; height: 44px; padding: 0; margin-right: 0; border: 1px solid #7999ae45; border-radius: 2px; background: transparent; color: #d3e0e9; transition: color .2s, border-color .2s; }
+.visual-nav > div > button:hover { color: #fff; border-color: #9db8c6; }
+.visual-nav > nav { position: absolute; top: calc(100% + 10px); left: max(22px,calc((100% - 1240px)/2)); right: max(22px,calc((100% - 1240px)/2)); border: 1px solid #344e63; border-radius: 2px; background: #101d2bf5; box-shadow: 0 22px 60px #0007; overflow-y: auto; max-height: calc(100dvh - 114px); backdrop-filter: blur(20px); }
 .visual-nav > nav ul { padding: 12px 24px; letter-spacing: 0; text-transform: none; }
 .visual-nav > nav li > a { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 55px; padding: 15px 0; border-color: #7999ae26; font-size: 17px; font-weight: 400; color: #d3e0e9; }
 .visual-nav > nav li > a > svg { color: #719aaf; transition: transform .2s, color .2s; }
@@ -263,7 +263,7 @@ a:focus-visible,button:focus-visible { outline: 2px solid #8bd3e2; outline-offse
  .visual-markets .container > .asset-heading { margin-bottom: 35px; padding-top: 0; }
  .visual-markets .asset-heading h2 { max-width: none; font-size: 46px; }
  .visual-nav > div > nav > .nav-link { padding-inline: 11px; }
- .visual-nav > div > nav > .nav-contact { margin-left: 10px; padding-inline: 16px; }
+ .visual-nav > div > nav > .nav-contact { margin-left: 0; padding-inline: 11px; }
 }
 @media(max-width:1023px) {
  .visual-nav > div > nav { display: none; }
@@ -298,13 +298,14 @@ a:focus-visible,button:focus-visible { outline: 2px solid #8bd3e2; outline-offse
 }
 @media(prefers-reduced-motion:reduce) { .visual-markets .asset-photo img { transition: none; } }
 
-/* Client portal entry, shared across desktop and mobile navigation. */
-.visual-nav > div > nav > .nav-login { margin-left: 7px; border: 1px solid #9dd5e4; background: #a0d8e6; color: #0b1721; padding: 12px 17px; white-space: nowrap; }
+/* Portal is a utility action: a restrained outline in the site's navy palette. */
+.visual-nav > div > nav > .nav-login { margin-left: 17px; min-height: 44px; padding: 11px 17px; gap: 20px; border: 1px solid #7999ae70; border-radius: 2px; background: transparent; color: #e2edf3; white-space: nowrap; }
 .visual-nav > div > nav > .nav-login::after { display: none; }
-.visual-nav > div > nav > .nav-login:hover { background: #c5edf5; color: #0b1721; }
-.visual-nav > nav li > .nav-login { margin-block: 12px 4px; padding: 14px 17px; min-height: 48px; border: 1px solid #9dd5e4; border-radius: 6px; background: #a0d8e6; color: #0b1721; }
-.visual-nav > nav li > .nav-login > svg { color: inherit; }
-.visual-nav > nav li > .nav-login:hover { background: #c5edf5; color: #0b1721; }
+.visual-nav > div > nav > .nav-login:hover { border-color: #9db8c6; background: #152430; color: #fff; }
+.visual-nav .nav-login > svg { color: #8db4c5; transition: color .2s; }
+.visual-nav .nav-login:hover > svg { color: #d3e8f0; }
+.visual-nav > nav li > .nav-login { margin-block: 12px 4px; padding: 13px 17px; min-height: 48px; border: 1px solid #7999ae70; border-radius: 2px; background: transparent; color: #e2edf3; font-size: 15px; font-weight: 500; }
+.visual-nav > nav li > .nav-login:hover { border-color: #9db8c6; background: #152430; color: #fff; }
 
 /* Shared scroll cue: identical dimensions and alignment in both sections. */
 .visual-hero > .scroll-indicator { align-items: center; }

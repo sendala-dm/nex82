@@ -13,3 +13,15 @@ Validation: production build, TypeScript and diff checks; browser checks on all 
 The previous build and Compose file are backed up in the production release directory. The approved earlier layout without asset photos remains available locally at http://100.100.1.110:8183/ from `/tmp/nex82-before-asset-photos`. It is not part of the production visitor flow.
 
 Photography is illustrative stock, not NEX82-owned equipment. Hero: https://images.unsplash.com/photo-1558494949-ef010cbdcc31. Asset-photo credits and source pages: `public/images/markets/sources.json`.
+
+## Button refinement — 10 December 2026
+
+Contact now shares the text-link treatment of the primary navigation. Portal
+Login uses a transparent navy-compatible outline, restrained arrow colour and
+2px corners instead of a bright cyan fill. Mobile menu controls and the menu
+panel use the same corner geometry, with 44px minimum control targets. Original
+copy, destinations, page structure and SEO metadata remain unchanged.
+
+Validated with the production build, TypeScript, seven routes and browser checks
+at 320, 390, 768, 1024 and 1440px, including mobile menu, Escape/focus return,
+Contact navigation, portal destination and canonical metadata.
